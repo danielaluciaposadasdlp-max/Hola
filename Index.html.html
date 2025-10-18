@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoArte Textil | Cuidar Creando</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* --- CSS Combinado --- */
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family:'Montserrat',sans-serif; line-height:1.6; background-color:#FAF6F0; color:#3A322A; scroll-behavior:smooth; }
+header { background-color:#FAF6F0; padding:15px 5%; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:1000; box-shadow:0 2px 4px rgba(0,0,0,0.05); }
+.logo { font-size:1.5rem; font-weight:700; color:#A3886D; }
+nav a { margin-left:20px; text-decoration:none; color:#3A322A; font-weight:600; transition:color 0.3s; }
+nav a:hover { color:#7B8D69; }
+.content-section { padding:80px 5%; text-align:center; max-width:1200px; margin:0 auto; }
+h2 { font-size:2.5rem; margin-bottom:40px; color:#A3886D; }
+.hero { background-color:#FAF6F0; height:70vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; padding-top:80px; border-bottom:5px solid #7B8D69; }
+.hero h1 { font-size:4rem; color:#3A322A; margin-bottom:15px; }
+.hero p { font-size:1.3rem; color:#A3886D; max-width:600px; margin-bottom:30px; }
+.cta-button { background-color:#7B8D69; color:white; padding:12px 25px; text-decoration:none; border-radius:5px; font-weight:700; transition:background-color 0.3s; }
+.cta-button:hover { background-color:#A3886D; }
+.about .summary { font-size:1.1rem; font-weight:600; margin-bottom:25px; }
+.about p { text-align:justify; margin-bottom:15px; }
+.mission-values { background-color:transparent; padding:40px 0 0 0; max-width:100%; }
+.values-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:30px; }
+.mission-box { background-color:#A3886D; color:white; padding:25px; border-radius:8px; text-align:left; grid-column:span 1; }
+.mission-box h3 { color:white; font-size:1.5rem; margin-top:0; }
+.value-card { background-color:#fff; padding:20px; border:1px solid #7B8D69; border-radius:8px; text-align:left; }
+.value-card h4 { color:#7B8D69; font-size:1.2rem; margin-bottom:10px; }
+.catalog { background-color:#fff; }
+.product-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; text-align:left; }
+.product-card { border:1px solid #EAE3D9; border-radius:8px; padding:20px; box-shadow:0 4px 8px rgba(0,0,0,0.05); }
+.product-card h3 { color:#7B8D69; margin-bottom:10px; }
+.product-card p { margin-bottom:15px; font-size:0.95rem; }
+.product-card ul { list-style:none; padding-left:0; font-size:0.9rem; }
+.product-card ul li { margin-bottom:5px; color:#3A322A; }
+.image-placeholder { background-color:#EAE3D9; height:180px; margin:15px 0; border-radius:8px; display:flex; justify-content:center; align-items:center; color:#A3886D; font-style:italic; font-size:0.9rem; }
+.team-section { background-color:#fff; }
+.team-section .summary { font-style:italic; margin-bottom:50px; color:#7B8D69; }
+.team-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; text-align:left; }
+.member-card { background-color:#FAF6F0; border:1px solid #EAE3D9; padding:25px; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,0.03); transition:transform 0.3s; }
+.member-card:hover { transform:translateY(-5px); box-shadow:0 6px 12px rgba(0,0,0,0.08); }
+.member-card h3 { color:#A3886D; margin-bottom:5px; font-size:1.4rem; }
+.member-card .role { font-weight:700; color:#3A322A; margin-bottom:15px; display:block; border-bottom:2px solid #7B8D69; padding-bottom:5px; font-size:1rem; }
+.member-card p { font-size:0.9rem; color:#3A322A; line-height:1.5; text-align:justify; }
+footer { background-color:#3A322A; color:white; padding:40px 5%; display:flex; justify-content:space-around; align-items:flex-start; flex-wrap:wrap; gap:30px; }
+footer h3 { color:#FAF6F0; margin-bottom:15px; font-size:1.4rem; }
+.contact-info, .social-media { flex-basis:45%; min-width:300px; }
+footer p { margin-bottom:8px; font-size:0.95rem; }
+footer a { color:#7B8D69; text-decoration:none; transition:color 0.3s; }
+footer a:hover { color:#FAF6F0; }
+.social-link { display:block; font-weight:600; margin:10px 0 20px 0; }
+.copyright { margin-top:30px; font-size:0.8rem; text-align:center; width:100%; }
+@media (max-width:768px){ .hero { height:50vh; } .hero h1 { font-size:2.5rem; } header { flex-direction:column; } nav { margin-top:10px; } nav a { margin:5px 10px; display:inline-block; } .values-grid { grid-template-columns:1fr; } footer { flex-direction:column; align-items:center; text-align:center; } .contact-info,.social-media { flex-basis:100%; min-width:unset; } .member-card p { text-align:left; } }
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ECOARTE TEXTIL</div>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#productos">Productos</a>
+<a href="#equipo">Equipo</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h1>CUIDAR CREANDO</h1>
+<p>Emprendimiento ecológico, artesanal y sustentable que transforma residuos en objetos útiles y con diseño.</p>
+<a href="#productos" class="cta-button">Ver Catálogo</a>
+</section>
+
+<section id="nosotros" class="content-section about">
+<h2>¿Quiénes Somos?</h2>
+<p class="summary">EcoArte surge como respuesta a la necesidad de <strong>reducir el impacto ambiental</strong> del consumo cotidiano, revalorizando residuos y promoviendo el uso responsable de los recursos.</p>
+<p>Elaboramos productos útiles y decorativos a partir de <strong>materiales reciclados</strong> como plástico reutilizado y telas, con detalles personalizados mediante corte láser. Nuestro equipo trabaja con el compromiso de generar un impacto positivo en el entorno y las personas.</p>
+
+<div class="mission-values">
+<div class="mission-box">
+<h3>Misión</h3>
+<p>Diseñar y elaborar productos artesanales sustentables, reutilizando materiales reciclados para transformar residuos en objetos útiles, creativos y con valor estético.</p>
+</div>
+<div class="value-card">
+<h4>Sustentabilidad</h4>
+<p>Reutilizamos materiales y cuidamos el ambiente en cada etapa del proceso.</p>
+</div>
+<div class="value-card">
+<h4>Responsabilidad Social</h4>
+<p>Colaboramos con la confección de mantas con telas recicladas para donación, además de usar packaging con semillas.</p>
+</div>
+</div>
+</section>
+
+<section id="productos" class="content-section catalog">
+<h2>Nuestros Productos Artesanales</h2>
+<div class="product-grid">
+<div class="product-card">
+<h3>Neceser / Cartuchera</h3>
+<p>Producto hecho a mano confeccionado a partir de
